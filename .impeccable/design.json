@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-10T16:22:27.656Z",
+  "title": "Design System: Tylan Tour Ltd",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Harbour Ink",
+        "canonical": "oklch(31.5% 0.066 241)",
+        "tonalRamp": [
+          "#030c15",
+          "#112636",
+          "#22435b",
+          "#3a6280",
+          "#5982a1",
+          "#7da4c1",
+          "#acc8de",
+          "#e1f1fe"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Slate Mist",
+        "canonical": "oklch(49.6% 0.045 238)",
+        "tonalRamp": [
+          "#050c11",
+          "#172630",
+          "#2c4352",
+          "#466274",
+          "#658295",
+          "#87a3b6",
+          "#b3c7d5",
+          "#e5f0f9"
+        ]
+      },
+      "blue": {
+        "role": "primary",
+        "displayName": "Action Blue",
+        "canonical": "oklch(54.3% 0.150 249)",
+        "tonalRamp": [
+          "#000b21",
+          "#00244e",
+          "#00407f",
+          "#005fad",
+          "#2381d2",
+          "#54a3f0",
+          "#93c9ff",
+          "#d3f2ff"
+        ]
+      },
+      "blue-hover": {
+        "role": "primary",
+        "displayName": "Pressed Blue",
+        "canonical": "oklch(48.1% 0.133 250)",
+        "tonalRamp": [
+          "#000b1f",
+          "#002549",
+          "#004178",
+          "#0760a5",
+          "#3581c9",
+          "#5fa3e7",
+          "#99c9fb",
+          "#d6f2ff"
+        ]
+      },
+      "blue-tint": {
+        "role": "primary",
+        "displayName": "Blue Tint",
+        "canonical": "oklch(94.7% 0.022 239)",
+        "tonalRamp": [
+          "#080c0e",
+          "#1e252a",
+          "#374149",
+          "#536069",
+          "#727f89",
+          "#94a0aa",
+          "#bcc6cd",
+          "#eaeff3"
+        ]
+      },
+      "sky": {
+        "role": "neutral",
+        "displayName": "Sky",
+        "canonical": "oklch(96.4% 0.016 239)",
+        "tonalRamp": [
+          "#090c0d",
+          "#202528",
+          "#394146",
+          "#565f66",
+          "#757f86",
+          "#97a0a7",
+          "#bec5ca",
+          "#ebeff2"
+        ]
+      },
+      "sky-deep": {
+        "role": "neutral",
+        "displayName": "Deep Sky",
+        "canonical": "oklch(91.3% 0.034 239)",
+        "tonalRamp": [
+          "#070c10",
+          "#1b252d",
+          "#32424e",
+          "#4d616f",
+          "#6c8090",
+          "#8ea2b0",
+          "#b8c6d1",
+          "#e7f0f6"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "oklch(100.0% 0.000 89)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#7d7d7d",
+          "#9e9e9e",
+          "#c4c4c4",
+          "#eeeeee"
+        ]
+      },
+      "soft": {
+        "role": "neutral",
+        "displayName": "Morning Soft",
+        "canonical": "oklch(97.7% 0.006 239)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#222426",
+          "#3d4042",
+          "#5b5e61",
+          "#7a7e80",
+          "#9b9fa1",
+          "#c2c4c6",
+          "#edeff0"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(91.3% 0.016 239)",
+        "tonalRamp": [
+          "#090c0d",
+          "#202528",
+          "#394146",
+          "#565f66",
+          "#757f86",
+          "#96a0a7",
+          "#bec5ca",
+          "#ebeff2"
+        ]
+      },
+      "on-ink-muted": {
+        "role": "neutral",
+        "displayName": "Ink Mist",
+        "canonical": "oklch(86.6% 0.028 239)",
+        "tonalRamp": [
+          "#070c0f",
+          "#1c252c",
+          "#34424b",
+          "#4f606c",
+          "#6f808d",
+          "#90a1ad",
+          "#bac6cf",
+          "#e8f0f5"
+        ]
+      },
+      "placeholder": {
+        "role": "neutral",
+        "displayName": "Placeholder Slate",
+        "canonical": "oklch(54.2% 0.041 239)",
+        "tonalRamp": [
+          "#060c11",
+          "#19262f",
+          "#2f4250",
+          "#496173",
+          "#688193",
+          "#8aa2b4",
+          "#b5c7d4",
+          "#e6f0f8"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The hero headline only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings and the contact card title."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Group headings, step titles, car model names (at 800)."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Hero introduction in Slate Mist, max 46ch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Buttons, tabs, trip field values; tabular figures for numbers."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels, car makes, chips, captions."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow",
+        "value": "0 1px 2px rgb(10 53 80 / 0.06), 0 14px 36px -14px rgb(10 53 80 / 0.22)",
+        "purpose": "Lift: hero photo, car tiles on hover."
+      },
+      {
+        "name": "shadow-lg",
+        "value": "0 2px 4px rgb(10 53 80 / 0.05), 0 28px 60px -24px rgb(10 53 80 / 0.32)",
+        "purpose": "Float: the trip form only."
+      },
+      {
+        "name": "rest",
+        "value": "0 1px 2px rgb(10 53 80 / 0.06)",
+        "purpose": "Service lists on the Morning Soft band."
+      },
+      {
+        "name": "thumb",
+        "value": "0 1px 3px rgb(10 53 80 / 0.14)",
+        "purpose": "Active trip tab."
+      },
+      {
+        "name": "caption",
+        "value": "0 6px 18px -8px rgb(10 53 80 / 0.4)",
+        "purpose": "Caption plates on place photos."
+      },
+      {
+        "name": "dock",
+        "value": "0 -8px 24px -12px rgb(10 53 80 / 0.25)",
+        "purpose": "Mobile bottom dock."
+      },
+      {
+        "name": "focus-ring",
+        "value": "outline: 3px solid var(--blue); outline-offset: 3px",
+        "purpose": "Global focus-visible; white on the ink card, ink and inset on the send cell."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "The one easing curve for all state changes."
+      },
+      {
+        "name": "duration-state",
+        "value": "200ms",
+        "purpose": "Background, color, border, shadow and the 3px chevron nudge."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transition: none; animation: none; scroll-behavior: auto",
+        "purpose": "Applied under prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "640px"
+      },
+      {
+        "name": "tablet",
+        "value": "900px"
+      },
+      {
+        "name": "narrow-desktop",
+        "value": "1100px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Action Blue pill for every WhatsApp or call action.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.85 9.85 0 0 0 12.04 2Z\"/></svg> WhatsApp +250 781 423 146</a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 12px 22px; border-radius: 999px; background: var(--blue); color: #fff; font-family: var(--f, Figtree, system-ui, sans-serif); font-weight: 700; font-size: 1.02rem; font-variant-numeric: tabular-nums; text-decoration: none; transition: background 200ms var(--ease); } .ds-btn-primary:hover { background: var(--blue-hover); } .ds-btn-primary:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }"
+    },
+    {
+      "name": "Outline Button on Ink",
+      "kind": "button",
+      "refersTo": "button-on-ink",
+      "description": "Secondary call action inside the ink contact card.",
+      "html": "<div class=\"ds-ink\"><a class=\"ds-btn-light\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6.6 3.5h2.6l1.4 4.2-2 1.4a11.5 11.5 0 0 0 6.3 6.3l1.4-2 4.2 1.4v2.6a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1Z\"/></svg> Call +250 788 214 418</a></div>",
+      "css": ".ds-ink { padding: 24px; background: var(--ink); border-radius: 28px; } .ds-btn-light { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 12px 22px; border-radius: 999px; border: 1.5px solid rgb(255 255 255 / 0.28); color: #fff; font-family: var(--f, Figtree, system-ui, sans-serif); font-weight: 700; font-size: 1.02rem; font-variant-numeric: tabular-nums; text-decoration: none; transition: border-color 200ms var(--ease); } .ds-btn-light:hover { border-color: #fff; } .ds-btn-light:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }"
+    },
+    {
+      "name": "Outline Call Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Top bar phone pill with a hairline outline.",
+      "html": "<a class=\"ds-btn-outline\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6.6 3.5h2.6l1.4 4.2-2 1.4a11.5 11.5 0 0 0 6.3 6.3l1.4-2 4.2 1.4v2.6a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1Z\"/></svg> +250 781 423 146</a>",
+      "css": ".ds-btn-outline { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border: 1.5px solid var(--line); border-radius: 999px; color: var(--ink); background: #fff; font-family: var(--f, Figtree, system-ui, sans-serif); font-weight: 700; font-size: 0.98rem; font-variant-numeric: tabular-nums; text-decoration: none; transition: border-color 200ms var(--ease), color 200ms var(--ease); } .ds-btn-outline:hover { border-color: var(--blue); color: var(--blue); } .ds-btn-outline:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }"
+    },
+    {
+      "name": "Trip Form",
+      "kind": "custom",
+      "refersTo": "trip-form",
+      "description": "Signature hero form: segmented tabs, a framed row of fields, a blue send cell and a live message preview.",
+      "html": "<form class=\"ds-trip\" onsubmit=\"return false\"><div class=\"ds-tabs\"><button type=\"button\" class=\"ds-tab\" aria-pressed=\"true\">A car or driver</button><button type=\"button\" class=\"ds-tab\" aria-pressed=\"false\">Plan a trip</button></div><div class=\"ds-fields\"><label class=\"ds-field\"><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z\"/><circle cx=\"12\" cy=\"10\" r=\"2.4\"/></svg><span class=\"ds-label\">Pick-up</span><input placeholder=\"Kigali Airport\"></label><label class=\"ds-field\"><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z\"/><circle cx=\"12\" cy=\"10\" r=\"2.4\"/></svg><span class=\"ds-label\">Going to</span><input placeholder=\"Your hotel\"></label><button class=\"ds-send\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.85 9.85 0 0 0 12.04 2Z\"/></svg> Send on WhatsApp</button></div><p class=\"ds-preview\"><b>Your message</b> <span>Hello Tylan Tour, I would like: Airport transfers.</span></p></form>",
+      "css": ".ds-trip { background: #fff; border-radius: 28px; padding: 10px 10px 14px; box-shadow: var(--shadow-lg); font-family: var(--f, Figtree, system-ui, sans-serif); color: var(--ink); } .ds-tabs { display: inline-flex; gap: 4px; margin: 6px 6px 10px; padding: 4px; background: var(--soft); border-radius: 999px; } .ds-tab { appearance: none; border: 0; background: transparent; padding: 9px 18px; border-radius: 999px; font: inherit; font-weight: 700; font-size: 0.98rem; color: var(--ink-soft); cursor: pointer; transition: background 200ms var(--ease), color 200ms var(--ease), box-shadow 200ms var(--ease); } .ds-tab:hover { color: var(--ink); } .ds-tab[aria-pressed=\"true\"] { background: #fff; color: var(--ink); box-shadow: 0 1px 3px rgb(10 53 80 / 0.14); } .ds-tab:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; } .ds-fields { display: grid; grid-template-columns: 1fr 1fr auto; border: 1.5px solid var(--line); border-radius: 18px; overflow: hidden; } .ds-field { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 10px; align-content: center; min-height: 68px; padding: 10px 16px; border-right: 1.5px solid var(--line); cursor: text; transition: background 200ms var(--ease); } .ds-field:hover { background: var(--soft); } .ds-field:focus-within { background: var(--sky); } .ds-field svg { grid-row: 1 / 3; align-self: center; color: var(--ink-soft); } .ds-label { font-size: 0.8rem; font-weight: 600; color: var(--ink-soft); } .ds-field input { grid-column: 2; border: 0; background: transparent; padding: 0; font: inherit; font-weight: 700; font-size: 1.02rem; color: var(--ink); min-width: 0; } .ds-field input:focus { outline: none; } .ds-field input::placeholder { color: #4f6a7d; font-weight: 600; } .ds-send { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-width: 210px; border: 0; padding: 0 24px; background: var(--blue); color: #fff; font: inherit; font-weight: 700; font-size: 1.05rem; cursor: pointer; transition: background 200ms var(--ease); } .ds-send:hover { background: var(--blue-hover); } .ds-send:focus-visible { outline: 3px solid var(--ink); outline-offset: -4px; } .ds-preview { margin: 12px 8px 0; font-size: 0.92rem; color: var(--ink-soft); } .ds-preview b { color: var(--ink); margin-right: 6px; }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Sticky white top bar with brand mark and pill section links.",
+      "html": "<header class=\"ds-top\"><a class=\"ds-brand\" href=\"#\"><span class=\"ds-mark\"><svg viewBox=\"0 0 24 24\" width=\"21\" height=\"21\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"6\" cy=\"18\" r=\"2.2\"/><circle cx=\"18\" cy=\"6\" r=\"2.2\"/><path d=\"M8.2 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.8\"/></svg></span><span class=\"ds-name\">Tylan Tour <span>Ltd</span></span></a><nav class=\"ds-nav\"><a href=\"#\">Services</a><a href=\"#\">Fleet</a><a href=\"#\">Places</a><a href=\"#\">Contact</a></nav></header>",
+      "css": ".ds-top { display: flex; align-items: center; gap: 28px; min-height: 68px; padding: 0 20px; background: rgb(255 255 255 / 0.94); border-bottom: 1px solid var(--line); font-family: var(--f, Figtree, system-ui, sans-serif); color: var(--ink); } .ds-brand { display: inline-flex; align-items: center; gap: 10px; margin-right: auto; text-decoration: none; color: inherit; } .ds-mark { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 11px; background: var(--blue); color: #fff; } .ds-name { font-weight: 800; font-size: 1.25rem; letter-spacing: -0.015em; } .ds-name span { font-weight: 600; color: var(--ink-soft); } .ds-nav { display: flex; gap: 4px; } .ds-nav a { padding: 8px 14px; border-radius: 999px; font-weight: 600; font-size: 0.98rem; color: var(--ink-soft); text-decoration: none; transition: background 200ms var(--ease), color 200ms var(--ease); } .ds-nav a:hover { background: var(--soft); color: var(--ink); } .ds-nav a:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }"
+    },
+    {
+      "name": "Service Row",
+      "kind": "custom",
+      "refersTo": "service-row",
+      "description": "A tappable service in a white list: tinted icon tile, name and detail, chevron; opens WhatsApp.",
+      "html": "<ul class=\"ds-svc-list\"><li><a class=\"ds-svc\" href=\"#\"><span class=\"ds-svc-ico\"><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10.5 13.5 4 11.2l1.2-1.7 7 .6 3.6-4.6c.8-1 2.2-1.3 3-.5.8.8.5 2.2-.5 3l-4.6 3.6.6 7-1.7 1.2-2.3-6.5\"/><path d=\"M3.5 20.5h7\"/></svg></span><span><b>Airport transfers</b><small>To and from Kigali International Airport</small></span><span class=\"ds-chev\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m9 5.5 6.5 6.5L9 18.5\"/></svg></span></a></li><li><a class=\"ds-svc\" href=\"#\"><span class=\"ds-svc-ico\"><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z\"/><circle cx=\"12\" cy=\"10\" r=\"2.4\"/></svg></span><span><b>Taxi services</b><small>Rides around Kigali</small></span><span class=\"ds-chev\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m9 5.5 6.5 6.5L9 18.5\"/></svg></span></a></li></ul>",
+      "css": ".ds-svc-list { list-style: none; margin: 0; padding: 0; background: #fff; border-radius: 18px; box-shadow: 0 1px 2px rgb(10 53 80 / 0.06); overflow: hidden; font-family: var(--f, Figtree, system-ui, sans-serif); } .ds-svc-list li + li { border-top: 1px solid var(--line); } .ds-svc { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 16px; min-height: 72px; padding: 12px 18px; color: var(--ink); text-decoration: none; transition: background 200ms var(--ease); } .ds-svc:hover { background: var(--sky); } .ds-svc:focus-visible { outline: 3px solid var(--blue); outline-offset: -3px; } .ds-svc-ico { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 14px; background: var(--blue-tint); color: var(--blue); } .ds-svc b { display: block; font-weight: 700; font-size: 1.05rem; line-height: 1.3; } .ds-svc small { display: block; font-size: 0.95rem; color: var(--ink-soft); line-height: 1.4; } .ds-chev { display: flex; color: var(--ink-soft); transition: transform 200ms var(--ease), color 200ms var(--ease); } .ds-svc:hover .ds-chev { color: var(--blue); transform: translateX(3px); }"
+    },
+    {
+      "name": "Car Tile",
+      "kind": "card",
+      "refersTo": "car-tile",
+      "description": "Fleet tile: make, model, fact chips, use and an ask link.",
+      "html": "<div class=\"ds-car\"><p class=\"ds-make\">Toyota</p><h3 class=\"ds-model\">Land Cruiser V8</h3><p class=\"ds-meta\"><span class=\"ds-chip\">4×4</span><span class=\"ds-chip\">7–8 seats</span></p><p class=\"ds-good\">Safaris and long roads</p><a class=\"ds-ask\" href=\"#\">Ask for this car <svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m9 5.5 6.5 6.5L9 18.5\"/></svg></a></div>",
+      "css": ".ds-car { display: flex; flex-direction: column; max-width: 240px; padding: 22px 20px 18px; border: 1.5px solid var(--line); border-radius: 18px; background: #fff; font-family: var(--f, Figtree, system-ui, sans-serif); color: var(--ink); transition: border-color 200ms var(--ease), box-shadow 200ms var(--ease); } .ds-car:hover { border-color: var(--sky-deep); box-shadow: var(--shadow); } .ds-car p, .ds-car h3 { margin: 0; } .ds-make { font-size: 0.88rem; font-weight: 600; color: var(--ink-soft); } .ds-model { margin-top: 2px; font-weight: 800; font-size: 1.35rem; line-height: 1.15; letter-spacing: -0.015em; } .ds-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px !important; } .ds-good { margin-top: 12px !important; font-size: 0.95rem; color: var(--ink-soft); } .ds-ask { display: inline-flex; align-items: center; gap: 4px; margin-top: 16px; font-weight: 700; font-size: 0.98rem; color: var(--blue); text-decoration: none; } .ds-ask:hover { text-decoration: underline; } .ds-ask:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 6px; }"
+    },
+    {
+      "name": "Fact Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Static pill for a vehicle fact such as type or seats.",
+      "html": "<span class=\"ds-chip\">Hybrid</span> <span class=\"ds-chip\">5 seats</span>",
+      "css": ".ds-chip { display: inline-flex; align-items: center; gap: 5px; padding: 3px 10px; border-radius: 999px; background: var(--soft); color: var(--ink); font-family: var(--f, Figtree, system-ui, sans-serif); font-size: 0.84rem; font-weight: 600; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Contact Card",
+      "kind": "card",
+      "refersTo": "contact-card",
+      "description": "The single dark surface: ink card with headline, copy and stacked contact actions.",
+      "html": "<div class=\"ds-contact\"><div><h2>Your journey, my priority!</h2><p>Message us with where, when and how many people.</p></div><a class=\"ds-c-btn\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.85 9.85 0 0 0 12.04 2Z\"/></svg> WhatsApp +250 781 423 146</a></div>",
+      "css": ".ds-contact { display: grid; gap: 20px; padding: 40px; border-radius: 28px; background: var(--ink); color: #fff; font-family: var(--f, Figtree, system-ui, sans-serif); } .ds-contact h2 { margin: 0; font-weight: 800; font-size: 2rem; line-height: 1.08; letter-spacing: -0.025em; } .ds-contact p { margin: 12px 0 0; max-width: 44ch; color: #c3d6e4; } .ds-c-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 12px 22px; border-radius: 999px; background: var(--blue); color: #fff; font-weight: 700; font-size: 1.02rem; text-decoration: none; transition: background 200ms var(--ease); } .ds-c-btn:hover { background: var(--blue-hover); } .ds-c-btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Calm Booking Desk",
+    "overview": "The page behaves like a good booking app in the BlaBlaCar register: light, airy, blue, and quietly competent. The visitor's job (say where and when, then send it) sits in the first viewport as a working white form, not as a poster. Everything after it is a calm, scannable list of what the company really offers: services as tappable rows, the fleet as text tiles, places as captioned photos, and one dark ink card where the phone numbers live.\n\nDensity is generous. Sections breathe on a fluid 56 to 96px rhythm, grounds alternate between white, a near-white cool grey and a pale sky blue, and a single clear action blue marks every place a tap leads to WhatsApp or a call. There is no texture, no ornament, and no shouting. Confidence comes from familiar conventions done carefully: pill buttons, segmented tabs, soft two-layer shadows, 1.75-stroke line icons, and Figtree set heavy for headings and plain for reading.\n\nThe owner rejected an earlier \"departure board\" direction (dark navy board, yellow flaps, stamp red). Nothing from that world carries over: no dark page grounds, no yellow, no board or ticket metaphors.",
+    "keyCharacteristics": [
+      "Light grounds only: white, cool soft grey and pale sky bands; one ink card at the foot.",
+      "One action blue for everything tappable; deep blue-navy ink for text.",
+      "Soft rounded geometry: pills for actions, 18px and 28px containers.",
+      "Figtree in one family, 400 to 800, sentence case throughout.",
+      "Two soft blue-tinted shadows, the stronger reserved for the trip form.",
+      "Quiet 200ms ease-out state changes, nothing that moves on its own."
+    ],
+    "rules": [
+      {
+        "name": "The One Action Blue Rule",
+        "body": "Action Blue means \"tap this\" or \"this is something we do\". Text is never blue unless it is a link, and no second accent hue exists. If a new surface wants a highlight, it uses Sky or Blue Tint, not a new color.",
+        "section": "colors"
+      },
+      {
+        "name": "The Light Ground Rule",
+        "body": "Page bands alternate Paper, Morning Soft and Sky. The only dark surface is the Harbour Ink contact card, inset within the page width with 28px corners; never a full-bleed dark section.",
+        "section": "colors"
+      },
+      {
+        "name": "The Sentence Case Rule",
+        "body": "Every label, tab, button and heading is in sentence case at normal tracking. No uppercase, no letter-spaced small caps, no kicker lines above headings.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Phone Rule",
+        "body": "Phone numbers, dates and seat counts use tabular figures so they read as checkable facts.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Float Rule",
+        "body": "The Float shadow belongs to the trip form, the page's most important object. Nothing else gets it.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Pill-for-Action Rule",
+        "body": "If it is a standalone thing you tap, it is a pill. The only square-edged action is the trip form's send button, which is a cell of the form's 18px field frame.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do keep every page ground light: Paper, Morning Soft (#f4f8fb) or Sky (#eaf5fd), with Harbour Ink (#0a3550) reserved for the single inset contact card.",
+      "Do use Action Blue (#0a72c2) for every WhatsApp or call action and Pressed Blue (#0860a5) for its hover.",
+      "Do make standalone actions 999px pills at least 52px tall on touch layouts.",
+      "Do use the two container radii, 18px and 28px, and the ink-tinted two-layer shadows from the Elevation section.",
+      "Do animate only background, color, border and shadow over 200ms with cubic-bezier(0.22, 1, 0.36, 1), and drop all transitions under prefers-reduced-motion.",
+      "Do draw new icons as 1.75-stroke line icons on a 24px grid.",
+      "Do label example photos as examples in their captions."
+    ],
+    "donts": [
+      "Don't bring back the departure-board world: no dark page grounds, no yellow, no flap, ticket or stamp devices.",
+      "Don't add a second accent hue; highlights come from Sky or Blue Tint.",
+      "Don't set labels or headings in uppercase or wide tracking, and don't add kicker lines above headings.",
+      "Don't use neutral black shadows, hard offset shadows, or the Float shadow on anything but the trip form.",
+      "Don't add texture, gradients beyond the hero's flat two-tone band, or decorative motion."
+    ]
+  }
+}
