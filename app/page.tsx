@@ -80,9 +80,14 @@ export default function Home() {
       <header className="top">
         <div className="wrap top-in">
           <a href="#main" className="brand">
-            <span className="brand-mark" aria-hidden="true">
-              <RouteIcon className="brand-ico" />
-            </span>
+            <Image
+              className="brand-logo"
+              src="/img/tylan-logo.jpeg"
+              alt=""
+              width={48}
+              height={48}
+              priority
+            />
             <span className="brand-name">
               Tylan Tour <span>Ltd</span>
             </span>
@@ -102,6 +107,17 @@ export default function Home() {
 
       <main id="main">
         <section className="hero" aria-labelledby="hero-h">
+          <div className="wrap hero-banner-wrap">
+            <figure className="hero-banner">
+              <Image
+                src="/img/hero-banner.jpeg"
+                alt="Explore Kigali, Rwanda and beyond: Kigali skyline with a gorilla, giraffe and elephant"
+                fill
+                priority
+                sizes="(max-width: 1200px) 100vw, 1200px"
+              />
+            </figure>
+          </div>
           <div className="wrap hero-in">
             <div className="hero-copy">
               <h1 id="hero-h" className="hero-title">
@@ -112,16 +128,6 @@ export default function Home() {
                 where you&rsquo;re going and we&rsquo;ll take it from there. Based in Kigali, Rwanda.
               </p>
             </div>
-            <figure className="hero-photo">
-              <Image
-                src="/img/kigali-houses.webp"
-                alt="Red-roofed houses on the green hills of Kigali"
-                fill
-                priority
-                sizes="(max-width: 900px) 1px, 44vw"
-              />
-              <figcaption>Kigali · example photo</figcaption>
-            </figure>
           </div>
           <div className="wrap">
             <TripForm />
