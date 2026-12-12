@@ -401,7 +401,7 @@ ol {
   align-items: center;
   justify-content: center;
   gap: 10px;
-  min-width: 210px;
+  min-width: 140px;
   border: 0;
   padding: 0 24px;
   background: var(--blue);
@@ -418,6 +418,72 @@ ol {
 .trip-send:focus-visible {
   outline-color: var(--ink);
   outline-offset: -4px;
+}
+.trip-choose {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 8px 0;
+  padding: 12px;
+  border-radius: var(--r);
+  background: var(--blue-tint);
+  animation: trip-choose-in 220ms var(--ease);
+}
+@keyframes trip-choose-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+.trip-choose-label {
+  font-weight: 700;
+  margin-right: 4px;
+}
+.trip-choice {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 22px;
+  border-radius: 999px;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 200ms var(--ease);
+}
+.trip-choice-wa {
+  background: #128c4b;
+}
+.trip-choice-wa:hover {
+  background: #0e733d;
+}
+.trip-choice-mail {
+  background: var(--blue);
+}
+.trip-choice-mail:hover {
+  background: var(--blue-hover);
+}
+.trip-choice:focus-visible {
+  outline-offset: 3px;
+}
+.trip-choose-cancel {
+  margin-left: auto;
+  border: 0;
+  background: none;
+  padding: 10px 12px;
+  font: inherit;
+  font-weight: 600;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+.trip-choose-cancel:hover {
+  color: var(--ink);
+}
+@media (prefers-reduced-motion: reduce) {
+  .trip-choose {
+    animation: none;
+  }
 }
 .trip-preview {
   display: flex;
@@ -572,7 +638,7 @@ ol {
 }
 .cars {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
 }
 .car {
@@ -906,6 +972,17 @@ ol {
   .trip-send {
     grid-column: 1 / -1;
     min-height: 56px;
+  }
+  .trip-choose-label {
+    flex-basis: 100%;
+  }
+  .trip-choice {
+    flex: 1;
+    justify-content: center;
+  }
+  .trip-choose-cancel {
+    flex-basis: 100%;
+    margin-left: 0;
   }
   .trip-preview {
     flex-direction: column;

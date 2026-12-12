@@ -199,17 +199,16 @@ export default function Home() {
                 Our fleet
               </h2>
               <p className="sec-note">
-                Five models, from city hybrids to a Land Cruiser for the parks. Ask for the one you
-                want and we&rsquo;ll confirm it for your dates.
+                SUVs, vans and buses, for one traveller or a whole group. Ask for the one you want
+                and we&rsquo;ll confirm it for your dates.
               </p>
             </div>
             <ul className="cars">
               {fleet.map((c) => (
                 <li key={c.model} className="car">
-                  <p className="car-make">{c.make}</p>
+                  <p className="car-make">Vehicle type</p>
                   <h3 className="car-model">{c.model}</h3>
                   <p className="car-meta">
-                    <span>{c.kind}</span>
                     <span className="car-seats">
                       <SeatIcon className="ico-s" />
                       {c.seats} seats
@@ -218,18 +217,18 @@ export default function Home() {
                   <p className="car-good">{c.good}</p>
                   <a
                     className="car-ask"
-                    href={waLink(`Hello Tylan Tour, I would like the ${c.make} ${c.model}. Dates: `)}
+                    href={waLink(`Hello Tylan Tour, I would like ${c.phrase}. Dates: `)}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    Ask for this car
+                    Ask for {c.phrase}
                     <ChevronIcon className="ico-s" />
                   </a>
                 </li>
               ))}
             </ul>
             <p className="fine">
-              Types, seats and uses are typical for each model. Ask us to confirm for your booking.
+              Types, seats and uses are typical for each vehicle. Ask us to confirm for your booking.
             </p>
           </div>
         </section>
@@ -339,7 +338,12 @@ export default function Home() {
                 <PhoneIcon className="ico" />
                 Call {PHONE_2}
               </a>
-              <a className="contact-mail" href={`mailto:${EMAIL}`}>
+              <a
+                className="contact-mail"
+                href={`mailto:${EMAIL}`}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <MailIcon className="ico-s" />
                 {EMAIL}
               </a>

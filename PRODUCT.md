@@ -68,7 +68,7 @@ Services (confirmed from flyers):
 - Accommodation and hotel booking
 - Safari adventures
 
-Fleet (confirmed): Kia Sorento, Kia Niro, 2023 Bestune NAT, Toyota Prius, Toyota Land Cruiser V8.
+Fleet (confirmed): shown by type only, no models: SUV, Van, Bus.
 
 Decided:
 - **No prices on the site.**

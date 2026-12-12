@@ -1,8 +1,15 @@
 "use client";
 
-import { useId, useMemo, useState } from "react";
-import { drive, trip, waLink } from "@/lib/site";
-import { CalendarIcon, FlagIcon, PeopleIcon, PinIcon, WhatsAppIcon } from "@/components/Icons";
+import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { EMAIL, drive, trip, waLink } from "@/lib/site";
+import {
+  CalendarIcon,
+  FlagIcon,
+  MailIcon,
+  PeopleIcon,
+  PinIcon,
+  WhatsAppIcon,
+} from "@/components/Icons";
 
 type Mode = "drive" | "trip";
 
@@ -11,18 +18,36 @@ const lists: Record<Mode, string[]> = {
   trip: trip.map((s) => s.name),
 };
 
-function buildMessage(service: string, from: string, to: string, date: string, people: string) {
-  const parts = [`Hello Tylan Tour, I would like: ${service}.`];
-  if (from.trim()) parts.push(`From: ${from.trim()}.`);
-  if (to.trim()) parts.push(`To: ${to.trim()}.`);
+function buildMessage(
+  mode: Mode,
+  service: string,
+  from: string,
+  to: string,
+  date: string,
+  people: string,
+) {
+  const lines = [
+    mode === "drive"
+      ? "Hello Tylan Tour, I would like to book a car or driver."
+      : "Hello Tylan Tour, I would like to plan a trip.",
+    "",
+    `Service: ${service}`,
+  ];
+  if (from.trim()) lines.push(`${mode === "drive" ? "Pick-up" : "Starting from"}: ${from.trim()}`);
+  if (to.trim()) lines.push(`Going to: ${to.trim()}`);
   if (date) {
     const d = new Date(`${date}T12:00:00`);
-    parts.push(
-      `Date: ${d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" })}.`,
+    lines.push(
+      `Date: ${d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" })}`,
     );
   }
-  if (people) parts.push(`People: ${people}.`);
-  return parts.join(" ");
+  if (people) lines.push(`People: ${people}`);
+  return lines.join("\n");
+}
+
+function mailtoLink(mode: Mode, message: string) {
+  const subject = mode === "drive" ? "Car or driver booking" : "Trip planning request";
+  return `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
 }
 
 export default function TripForm() {
@@ -33,10 +58,16 @@ export default function TripForm() {
   const [to, setTo] = useState("");
   const [date, setDate] = useState("");
   const [people, setPeople] = useState("1");
+  const [choosing, setChoosing] = useState(false);
+  const firstChoice = useRef<HTMLAnchorElement>(null);
+
+  useEffect(() => {
+    if (choosing) firstChoice.current?.focus();
+  }, [choosing]);
 
   const message = useMemo(
-    () => buildMessage(service, from, to, date, people),
-    [service, from, to, date, people],
+    () => buildMessage(mode, service, from, to, date, people),
+    [mode, service, from, to, date, people],
   );
 
   const pick = (m: Mode) => {
@@ -50,7 +81,10 @@ export default function TripForm() {
       aria-label="Plan your ride or trip"
       onSubmit={(e) => {
         e.preventDefault();
-        window.open(waLink(message), "_blank", "noopener,noreferrer");
+        setChoosing(true);
+      }}
+      onKeyDown={(e) => {
+        if (e.key === "Escape" && choosing) setChoosing(false);
       }}
     >
       <div className="trip-tabs" role="group" aria-label="What do you need?">
@@ -121,11 +155,40 @@ export default function TripForm() {
             onChange={(e) => setPeople(e.target.value)}
           />
         </label>
-        <button type="submit" className="trip-send">
-          <WhatsAppIcon className="ico" />
-          Send on WhatsApp
+        <button type="submit" className="trip-send" aria-expanded={choosing}>
+          Send
         </button>
       </div>
+
+      {choosing && (
+        <div className="trip-choose" role="group" aria-label="Send your message by">
+          <span className="trip-choose-label">Send with</span>
+          <a
+            ref={firstChoice}
+            className="trip-choice trip-choice-wa"
+            href={waLink(message)}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => setChoosing(false)}
+          >
+            <WhatsAppIcon className="ico" />
+            WhatsApp
+          </a>
+          <a
+            className="trip-choice trip-choice-mail"
+            href={mailtoLink(mode, message)}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => setChoosing(false)}
+          >
+            <MailIcon className="ico" />
+            Email
+          </a>
+          <button type="button" className="trip-choose-cancel" onClick={() => setChoosing(false)}>
+            Cancel
+          </button>
+        </div>
+      )}
 
       <p className="trip-preview" aria-live="polite">
         <span className="trip-preview-label">Your message</span>

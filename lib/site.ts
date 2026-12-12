@@ -80,16 +80,14 @@ export const trip: Service[] = [
 
 export type Car = {
   model: string;
-  make: string;
-  kind: string;
+  /** How to name the vehicle in a sentence, e.g. "an SUV". */
+  phrase: string;
   seats: string;
   good: string;
 };
 
 export const fleet: Car[] = [
-  { make: "Toyota", model: "Land Cruiser V8", kind: "4×4", seats: "7–8", good: "Safaris and long roads" },
-  { make: "Kia", model: "Sorento", kind: "SUV", seats: "7", good: "Families and small groups" },
-  { make: "Kia", model: "Niro", kind: "Crossover", seats: "5", good: "City and airport runs" },
-  { make: "Bestune", model: "NAT 2023", kind: "Electric", seats: "5", good: "Quiet city driving" },
-  { make: "Toyota", model: "Prius", kind: "Hybrid", seats: "5", good: "Everyday trips and taxis" },
+  { model: "SUV", phrase: "an SUV", seats: "5–7", good: "Comfort on city and upcountry roads" },
+  { model: "Van", phrase: "a van", seats: "7–14", good: "Families and groups with luggage" },
+  { model: "Bus", phrase: "a bus", seats: "25–30", good: "Large groups, events and tours" },
 ];
