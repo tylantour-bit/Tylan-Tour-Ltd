@@ -107,17 +107,6 @@ export default function Home() {
 
       <main id="main">
         <section className="hero" aria-labelledby="hero-h">
-          <div className="wrap hero-banner-wrap">
-            <figure className="hero-banner">
-              <Image
-                src="/img/hero-banner.jpeg"
-                alt="Explore Kigali, Rwanda and beyond: Kigali skyline with a gorilla, giraffe and elephant"
-                fill
-                priority
-                sizes="(max-width: 1200px) 100vw, 1200px"
-              />
-            </figure>
-          </div>
           <div className="wrap hero-in">
             <div className="hero-copy">
               <h1 id="hero-h" className="hero-title">
@@ -128,6 +117,15 @@ export default function Home() {
                 where you&rsquo;re going and we&rsquo;ll take it from there. Based in Kigali, Rwanda.
               </p>
             </div>
+            <figure className="hero-photo">
+              <Image
+                src="/img/hero-banner.jpeg"
+                alt="Explore Kigali, Rwanda and beyond: Kigali skyline with a gorilla, giraffe and elephant"
+                fill
+                priority
+                sizes="(max-width: 900px) 1px, 44vw"
+              />
+            </figure>
           </div>
           <div className="wrap">
             <TripForm />
